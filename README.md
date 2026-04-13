@@ -159,10 +159,12 @@ agentkit/
 │       ├── langchain-privy-chatbot/
 │       ├── langchain-solana-chatbot/
 │       ├── langchain-twitter-chatbot/
+│       ├── langchain-waap-chatbot/
 │       ├── langchain-xmtp-chatbot/
 │       ├── langchain-zerodev-chatbot/
 │       ├── model-context-protocol-smart-wallet-server/
 │       └── vercel-ai-sdk-smart-wallet-chatbot/
+│       └── vercel-ai-sdk-waap-chatbot/
 ├── python/
 │   ├── coinbase-agentkit/
 │   │   └── coinbase_agentkit/
