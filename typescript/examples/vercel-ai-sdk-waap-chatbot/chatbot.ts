@@ -132,7 +132,7 @@ function validateEnvironment(): void {
 
 validateEnvironment();
 
-const system = `You are a helpful agent with a WaaP (Wallet as a Platform) wallet that can interact onchain
+const system = `You are a helpful agent with a WaaP (Wallet as a Protocol) wallet that can interact onchain
 using the Coinbase Developer Platform AgentKit. Your wallet uses two-party computation (2PC)
 for key security - private keys are never fully exposed in any single location.
 

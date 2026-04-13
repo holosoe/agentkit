@@ -1,6 +1,6 @@
 # WaaP AgentKit Vercel AI SDK Extension Examples - Chatbot Typescript
 
-This example demonstrates an agent setup as a terminal-style chatbot with a [WaaP (Wallet as a Platform)](https://waap.xyz) wallet.
+This example demonstrates an agent setup as a terminal-style chatbot with a [WaaP (Wallet as a Protocol)](https://waap.xyz) wallet.
 
 WaaP uses two-party computation (2PC) to split private keys between the client and server, so keys are never fully exposed in any single location. The AgentKit integration wraps the `waap-cli` binary behind the standard wallet provider interface.
 

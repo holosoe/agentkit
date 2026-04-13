@@ -126,7 +126,7 @@ function extractLongestHex(output: string): `0x${string}` {
 /**
  * A wallet provider that uses the waap-cli binary for signing operations.
  *
- * WaaP (Wallet as a Platform) manages private keys server-side using
+ * WaaP (Wallet as a Protocol) manages private keys server-side using
  * two-party computation, so keys are never exposed locally. This provider
  * shells out to the waap-cli for all signing operations and uses a Viem
  * PublicClient for read-only blockchain queries.
